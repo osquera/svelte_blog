@@ -1,0 +1,35 @@
+{
+    "name": "svelte-blog",
+    "version": "0.0.1",
+    "private": true,
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite dev",
+        "preview": "vite preview",
+        "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+        "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+    },
+    "devDependencies": {
+        "@sveltejs/adapter-cloudflare": "^7.2.6",
+        "@sveltejs/kit": "^2.50.1",
+        "@sveltejs/vite-plugin-svelte": "^6.2.4",
+        "@tailwindcss/typography": "^0.5.19",
+        "@tailwindcss/vite": "^4.1.18",
+        "@types/node": "^25.1.0",
+        "autoprefixer": "^10.4.24",
+        "mdsvex": "^0.12.6",
+        "rehype-slug": "^6.0.0",
+        "remark-abbr": "^1.4.2",
+        "remark-github": "^12.0.0",
+        "svelte": "^5.49.1",
+        "svelte-check": "^4.3.6",
+        "tailwindcss": "^4.1.18",
+        "typescript": "^5.9.3",
+        "vite": "^7.3.1"
+    },
+    "type": "module",
+    "dependencies": {
+        "fuse.js": "^7.1.0",
+        "gray-matter": "^4.0.3"
+    }
+}

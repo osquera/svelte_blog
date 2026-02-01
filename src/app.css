@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* 1. Force 'dark:' variants to trigger based on the .dark class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  /* 2. Ensure html and body take up full height so h-full works */
+  html, body {
+    height: 100%;
+  }
+
+  /* Optional: Keep your fonts consistent if you had a custom font before */
+  html {
+    font-family: system-ui, sans-serif; /* Or your specific font stack */
+  }
+}
